@@ -1,0 +1,48 @@
+body {
+    background-color: #1a1a1a; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    gap: 20px; 
+}
+
+.eye {
+    width: 150px;
+    height: 200px;
+    background-color: white;
+    border-radius: 70px; 
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.pupil {
+    width: 40px;
+    height: 60px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    
+    animation: moveLeftRight 3s infinite ease-in-out;
+}
+
+
+@keyframes moveLeftRight {
+    0%, 100% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(-40px); 
+    }
+    75% {
+        transform: translateX(40px);
+    }
+}
